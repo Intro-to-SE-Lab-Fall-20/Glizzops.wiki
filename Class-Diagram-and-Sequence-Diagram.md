@@ -1,0 +1,1 @@
+I am posting this here as a group document to discuss what a Class Diagram and Sequence Diagram are. Also, feel free to add any diagrams that are created here for review.
