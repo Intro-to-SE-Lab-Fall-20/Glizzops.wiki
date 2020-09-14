@@ -13,8 +13,7 @@ ________________________________________________________________________________
 We went over the Grading Sprint 2 Doc and decided when the next best time to meet up would be to get started on sprint 2.
 
 _________________________________________________________________________________________________________________________________________________________
-## Meeting 4: 9/14/20 4:30 P.M. -  P.M.
+## Meeting 4: 9/14/20 4:30 P.M. -  5:25 P.M.
 
-We 
-
+We looked into what Class Diagrams and Sequence Diagrams are and assigned them to Melvin and Alexander. Next, we discussed what core feature we would work on first and decided on the Login feature as our starting point.  We then looked for templates that we could use as examples to build off of for our features. 
 
