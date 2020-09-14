@@ -17,3 +17,4 @@ ________________________________________________________________________________
 
 We looked into what Class Diagrams and Sequence Diagrams are and assigned them to Melvin and Alexander. Next, we discussed what core feature we would work on first and decided on the Login feature as our starting point.  We then looked for templates that we could use as examples to build off of for our features. 
 
+_________________________________________________________________________________________________________________________________________________________
