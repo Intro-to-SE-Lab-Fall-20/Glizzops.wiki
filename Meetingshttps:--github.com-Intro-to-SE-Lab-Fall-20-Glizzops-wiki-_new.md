@@ -18,3 +18,6 @@ ________________________________________________________________________________
 We looked into what Class Diagrams and Sequence Diagrams are and assigned them to Melvin and Alexander. Next, we discussed what core feature we would work on first and decided on the Login feature as our starting point.  We then looked for templates that we could use as examples to build off of for our features. 
 
 _________________________________________________________________________________________________________________________________________________________
+## Meeting 5: 9/21/20 4:00 P.M. -
+
+We began with talking about what we all should be or are working on.  Melvin finished the class diagram and Alexander finished the sequence diagram.  William is working on the ground work of the website
