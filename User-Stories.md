@@ -1,2 +1,40 @@
-Logging into Email
+**User Story 1: Logging into Email**
 ***
+As a user, I would like to login to my email.
+
+**Core Feature**
+
+**Priority: High** 
+
+**Risk: Moderate** 
+
+**Sub Stories:**
+* As a user, I want to enter in my email and password to login.
+* As a user, I want to be taken to my inbox after login.
+
+**Task Breakdown:**
+* Make a default login webpage.
+* Have a database to store login information.
+* Direct to the user's email inbox
+
+**User Story 2: Composing, Editing, and Sending emails**
+***
+As a user, I want to be able to make and send emails to others.
+
+**Core Feature**
+
+**Priority: High** 
+
+**Risk: High** 
+
+**Sub Stories:**
+* As a user, I want a button that I can click to compose new emails.
+* As a user, I want to be able to save and edit emails I have not sent yet.
+* As a user, I want a button to send my email.
+
+**Task Breakdown:**
+* Create a new email box model
+* Have a button that displays the new email box model
+* Have a tab for saved unfinished emails
+* Ability to reopen unfinished emails
+* Have a send button
