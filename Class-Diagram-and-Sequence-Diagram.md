@@ -1,1 +1,1 @@
-I am posting this here to discuss what a Class Diagram and Sequence Diagram are. Also, feel free to add any diagrams that are created here for review.
+![](file:///C:/Users/jwdia/Downloads/Class_Diagram.pdf)
