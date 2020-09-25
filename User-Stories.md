@@ -38,3 +38,23 @@ As a user, I want to be able to make and send emails to others.
 * Have a tab for saved unfinished emails
 * Ability to reopen unfinished emails
 * Have a send button
+
+**User Story 3: Attachments**
+***
+As a user, I want to be able to send attachments
+
+**Core Feature**
+
+**Priority: Moderate** 
+
+**Risk: Moderate** 
+
+**Sub Stories:**
+* As a user, I want to send pictures.
+* As a user, I want to send videos.
+
+**Task Breakdown:**
+* Have a button to add attachments
+* Have a way to search the computer for the attachment
+* Have a maximum file size
+* Ability to send multiple attachments.
