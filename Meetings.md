@@ -24,4 +24,10 @@ We began with talking about what we all should be or are working on.  Melvin fin
 
 _________________________________________________________________________________________________________________________________________________________
 ## Meeting 6: 9/24/20 4:00 P.M. -  5:00 P.M.
+
 We talked about where we were in the coding aspect of the sprint.  We have to redo the Sequence diagrams after looking back at the grading rubric. We created some issues for the user stories and set a milestone for sprint 3.
+
+_________________________________________________________________________________________________________________________________________________________
+## Meeting 7: 9/29/20 4:00 P.M. - 5:00 P.M.
+
+We had a talk with the TA to help us find out how to get caught up on our work since we really don't know what we are doing.
