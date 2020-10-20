@@ -31,3 +31,10 @@ ________________________________________________________________________________
 ## Meeting 7: 9/29/20 4:00 P.M. - 5:00 P.M.
 
 We had a talk with the TA to help us find out how to get caught up on our work since we really don't know what we are doing.
+
+_________________________________________________________________________________________________________________________________________________________
+## Meeting 8: 10/6/20 5:00 P.M. - 5:30 P.M.
+
+We are going to make sure that we can get the most points available with out the code because we are going to the start from scratch again.
+
+_________________________________________________________________________________________________________________________________________________________
