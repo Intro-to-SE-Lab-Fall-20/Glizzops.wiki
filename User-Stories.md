@@ -9,13 +9,16 @@ As a user, I would like to login to my email.
 **Risk: Moderate** 
 
 **Sub Stories:**
+* As a user, I want to create a new email account
 * As a user, I want to enter in my email and password to login.
 * As a user, I want to be taken to my inbox after login.
+* As a user, I want my password to be protected
 
 **Task Breakdown:**
 * Make a default login webpage.
 * Have a database to store login information.
 * Direct to the user's email inbox
+* Hash out the passwords
 
 **User Story 2: Composing, Editing, and Sending emails**
 ***
