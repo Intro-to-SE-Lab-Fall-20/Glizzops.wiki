@@ -38,3 +38,11 @@ ________________________________________________________________________________
 We are going to make sure that we can get the most points available with out the code because we are going to the start from scratch again.
 
 _________________________________________________________________________________________________________________________________________________________
+## Meeting 9: 10/13/20 5:00 P.M. - 6:00 P.M.
+
+William is having problems getting to login feature to work.  The rest of us are looking into the other features needed before the demo.
+
+_________________________________________________________________________________________________________________________________________________________
+## Meeting 10: 10/20/20 4:00 P.M. - 4:45 P.M.
+
+
