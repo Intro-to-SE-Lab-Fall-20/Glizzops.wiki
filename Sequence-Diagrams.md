@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/746126879831883858/758963375429386260/glizzop_sequenceDiagram.png)
