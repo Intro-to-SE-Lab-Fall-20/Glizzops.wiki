@@ -45,4 +45,6 @@ William is having problems getting to login feature to work.  The rest of us are
 _________________________________________________________________________________________________________________________________________________________
 ## Meeting 10: 10/20/20 4:00 P.M. - 4:45 P.M.
 
+William has finished the Login feature.  Alexander is working on the inbox feature and Melvin is working on the Composing and Sending feature.  Jonathan is working on the Github as well as the Test Template need for submission.
 
+_________________________________________________________________________________________________________________________________________________________
