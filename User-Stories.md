@@ -20,7 +20,27 @@ As a user, I would like to login to my email.
 * Direct to the user's email inbox
 * Hash out the passwords
 
-**User Story 2: Composing, Editing, and Sending emails**
+**User Story 2: Having an Inbox**
+***
+As a user, I want a webpage to see the emails that I have received.
+
+**Core Feature**
+
+**Priority: High** 
+
+**Risk: Moderate** 
+
+**Sub Stories:**
+* As a user, I want to click on an email to view it
+* As a user, I want to see multiple emails at a time.
+* As a user, I want to be taken to my inbox after login.
+
+**Task Breakdown:**
+* Make the login webpage go to the inbox after login.
+* See multiple emails at a time.
+* Ability to view emails.
+
+**User Story 3: Composing, Editing, and Sending emails**
 ***
 As a user, I want to be able to make and send emails to others.
 
@@ -42,7 +62,7 @@ As a user, I want to be able to make and send emails to others.
 * Ability to reopen unfinished emails
 * Have a send button
 
-**User Story 3: Attachments**
+**User Story 4: Attachments**
 ***
 As a user, I want to be able to send attachments
 
