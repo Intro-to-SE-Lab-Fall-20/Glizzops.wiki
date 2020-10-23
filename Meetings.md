@@ -48,3 +48,8 @@ ________________________________________________________________________________
 William has finished the Login feature.  Alexander is working on the inbox feature and Melvin is working on the Composing and Sending feature.  Jonathan is working on the Github as well as the Test Template need for submission.
 
 _________________________________________________________________________________________________________________________________________________________
+## Meeting 11: 10/23/20 4:00 P.M. - 5:00 P.M.
+
+William and Alexander are getting errors while working on the inbox feature.  Jonathan finished the the User Stories and is helping Melvin with the Test Template document for submission tonight.
+
+_________________________________________________________________________________________________________________________________________________________
